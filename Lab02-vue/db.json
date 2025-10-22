@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Community Clean-up Drive",
+      "date": "2023-11-15",
+      "location": "Central Park",
+      "description": "Join us for a day of cleaning up our community park. Gloves and bags will be provided.",
+      "category": "Environment",
+      "organizer": "Green Future Initiative",
+      "imageUrl": "https://via.placeholder.com/400x300?text=Clean+Up"
+    },
+    {
+      "id": 2,
+      "title": "Food Donation Drive",
+      "date": "2023-11-20",
+      "location": "Downtown Community Center",
+      "description": "Help us collect food for families in need. Non-perishable items are greatly appreciated.",
+      "category": "Charity",
+      "organizer": "Community Care Network",
+      "imageUrl": "https://via.placeholder.com/400x300?text=Food+Drive"
+    },
+    {
+      "id": 3,
+      "title": "Tech for Seniors Workshop",
+      "date": "2023-11-25",
+      "location": "City Library",
+      "description": "Volunteer to help seniors learn basic computer skills and smartphone usage.",
+      "category": "Education",
+      "organizer": "Digital Inclusion Project",
+      "imageUrl": "https://via.placeholder.com/400x300?text=Tech+Workshop"
+    },
+    {
+      "id": 4,
+      "title": "Tree Planting Event",
+      "date": "2023-12-05",
+      "location": "Riverside Park",
+      "description": "Be part of our reforestation efforts. Help us plant 100 trees along the riverbank.",
+      "category": "Environment",
+      "organizer": "Urban Forest Initiative",
+      "imageUrl": "https://via.placeholder.com/400x300?text=Tree+Planting"
+    },
+    {
+      "id": 5,
+      "title": "Blood Donation Camp",
+      "date": "2023-12-10",
+      "location": "City Hospital",
+      "description": "Donate blood and save lives. All donors will receive a free health check-up.",
+      "category": "Healthcare",
+      "organizer": "Red Cross Society",
+      "imageUrl": "https://via.placeholder.com/400x300?text=Blood+Donation"
+    },
+    {
+      "id": 6,
+      "title": "Community Art Festival",
+      "date": "2023-12-15",
+      "location": "Downtown Square",
+      "description": "Celebrate local art with music, painting demonstrations, and interactive workshops for all ages.",
+      "category": "Arts & Culture",
+      "organizer": "Creative Community Alliance",
+      "imageUrl": "https://via.placeholder.com/400x300?text=Art+Festival"
+    }
+  ]
+}
